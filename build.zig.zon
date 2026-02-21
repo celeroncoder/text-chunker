@@ -1,0 +1,13 @@
+.{
+    .name = .text_chunker,
+    .version = "0.1.0",
+    .fingerprint = 0xeffc6fb221efc3df,
+    .minimum_zig_version = "0.14.0",
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "LICENSE",
+        "README.md",
+    },
+}
